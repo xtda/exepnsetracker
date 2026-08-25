@@ -1,0 +1,27 @@
+# Local configuration and secrets
+/.env
+/.env.*
+!/.env.example
+
+# Go build and test artifacts
+/bin/
+/.cache/
+*.test
+coverage.out
+coverage.html
+*.prof
+
+# Local application data
+/data/
+/backups/
+
+# Local workbook inspection artifacts and source business data
+/.tmp-workbook/
+/control_negocio_reposteria*.xlsx
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

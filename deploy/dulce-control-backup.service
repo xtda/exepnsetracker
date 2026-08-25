@@ -1,0 +1,10 @@
+[Unit]
+Description=Create and verify a Dulce Control backup
+
+[Service]
+Type=oneshot
+User=dulce
+Group=dulce
+WorkingDirectory=/opt/dulce-control
+EnvironmentFile=/etc/dulce-control.env
+ExecStart=/opt/dulce-control/dulce-admin backup --keep 30

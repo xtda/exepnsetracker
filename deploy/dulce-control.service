@@ -1,0 +1,20 @@
+[Unit]
+Description=Dulce Control bakery ledger
+After=network.target
+
+[Service]
+Type=simple
+User=dulce
+Group=dulce
+WorkingDirectory=/opt/dulce-control
+EnvironmentFile=/etc/dulce-control.env
+ExecStart=/opt/dulce-control/dulce-control
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/dulce-control /var/backups/dulce-control
+
+[Install]
+WantedBy=multi-user.target
